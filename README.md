@@ -2,6 +2,8 @@
 🔭 I'm currently working on improving my coding skills and building projects.<br>🤝 I'm looking to collaborate on beginner-friendly open-source and web development projects.<br>🌱 I'm currently learning C++, Java, DSA, and Full Stack Web Development.<br>💬 Ask me about C++, Java, HTML, CSS, and beginner-level programming.<br>🎯 My goal is to become a skilled Full Stack Developer.<br>⚡ Fun fact: I believe every bug is an opportunity to learn something new!
 
 
+
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/aparna-kumari-b0815537a) 
 
